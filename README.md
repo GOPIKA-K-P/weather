@@ -1,8 +1,8 @@
 # My Project
 
-This content is dynamically generated in Indian Time (IST): 2027-01-01 05:32:52 IST
+This content is dynamically generated in Indian Time (IST): 2027-01-01 12:04:02 IST
 
 
 Current Weather in Coimbatore:
-Temperature: 21.88 °C
-Condition: mist
+Temperature: 27.88 °C
+Condition: few clouds
